@@ -20,6 +20,7 @@ validation/ objective checks of the annotations (environment replay, static chec
 inter-annotator agreement files were removed: each trajectory was reviewed by one annotator, so no
 per-annotator duplicate annotations exist; annotation quality is instead checked against
 annotator-independent evidence (Section II-E/II-F of the paper, `validation/README.md`).
+A second label sheet for a 30-trajectory sample, by one author, is in `validation/sample_labels_30/`.
 
 ## Requirements
 Python 3.10+, `numpy`, `matplotlib`, `scipy`. Run **all commands from the package root**.

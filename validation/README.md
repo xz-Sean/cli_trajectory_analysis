@@ -4,7 +4,7 @@ This directory holds everything behind Section II-E/II-F of the revised paper: t
 checks we ran on the human annotations after the first submission, the inputs they used, the raw
 outputs they produced, and the scripts that turn those outputs into the numbers in the paper.
 
-Nothing here depends on an annotator. The checks compare the annotated time points with
+Apart from `sample_labels_30/`, nothing here depends on an annotator. The checks compare the annotated time points with
 (a) the state of the task environment, rebuilt and replayed step by step (`replay/`),
 (b) rule-based detectors run over the trajectory text (`static_checks/`),
 (c) the earlier v1 annotation round (`codebook_history/`), and
@@ -22,6 +22,7 @@ validation/
   static_checks/       E1: rule-based t_surface detector, evidence-quote localisation, fabrication, action codes
   codebook_history/    E6: v1 schema, v1 -> v2 field mapping, codebook history
   corpus_filtering/    E7: Terminal-Bench task metadata and the audit of the task filter
+  sample_labels_30/    a second label sheet for a 30-trajectory sample, by one author, next to the final labels
 ```
 
 ## 1. Replay (`replay/`)
